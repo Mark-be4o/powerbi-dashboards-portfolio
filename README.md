@@ -49,6 +49,10 @@ Power BI Desktop and Tableau, with Excel/CSV sources.
 - The .pbix source files and datasets are not included in this repo. Only exported previews are published.
 - The previews are screenshots, so the figures shown are as they appeared in each dashboard at export time.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
