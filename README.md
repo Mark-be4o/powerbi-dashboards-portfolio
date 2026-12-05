@@ -1,6 +1,6 @@
 # Power BI Dashboards Portfolio
 
-Dashboards built in Power BI while learning data modeling, DAX measures and business reporting. Each preview below is an exported image of a finished dashboard.
+A portfolio of business dashboards built mainly in Power BI (one in Tableau). Each preview below is an exported screenshot of a dashboard; the source files and data are not included.
 
 ## Dashboards
 
@@ -24,30 +24,31 @@ Dashboards built in Power BI while learning data modeling, DAX measures and busi
 
 ![Total sales dashboard: sales by sub-category, year, zone, customer gender and product category](previews/total_sales_dashboard.png)
 
-### Flipkart-style e-commerce sales dashboard
+### Total sales till Jan-25: alternative dark-themed layout of the same sales report
 
-![Flipkart-style e-commerce sales dashboard](previews/flipkart_sales_dashboard.png)
+![Total sales till Jan-25, alternative layout](previews/flipkart_sales_dashboard.png)
 
 ### Cost, profit and sales by item type, year and sales channel
 
 ![Cost, profit and sales by item type, year and sales channel](previews/profit_by_item_type_dashboard.png)
 
-### KPI dashboard with map and quarterly trend
+### Tableau: KPIs, quantity by product category, sales map, cost split and quarterly trend
 
-![KPI dashboard with map and quarterly trend](previews/kpis_map_dashboard.jpg)
+![Tableau KPI dashboard with map and quarterly trend](previews/kpis_map_dashboard.jpg)
 
 ## Skills shown
 
-Data cleaning and star-schema modeling, DAX measures, KPI cards, time-series and category charts, slicers and map visuals.
+KPI cards, category and time-series charts, funnel, donut and pie charts, slicers, and a map visual (in the Tableau dashboard).
 
 ## Tools
 
-Power BI Desktop, Excel/CSV sources.
+Power BI Desktop and Tableau, with Excel/CSV sources.
 
 ## Notes
 
-The .pbix source files and datasets are not included in this repo. Only exported previews are published.
+- The .pbix source files and datasets are not included in this repo. Only exported previews are published.
+- The previews are screenshots, so the figures shown are as they appeared in each dashboard at export time.
 
 ## Author
 
-Mark Ayman
+Mark Ayman · [GitHub](https://github.com/Mark-be4o)
